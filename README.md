@@ -56,8 +56,6 @@
 <img src="assets/icons/sqlite.svg" width="64" height="64" alt="SQLite" title="SQLite">
 </p>
 
-<p align="center"><sub>Research stack: JAX, PennyLane, Qiskit, PyTorch, LoRA (PEFT), matrix product states, reproducible experiments with uv</sub></p>
-
 <hr>
 
 <h2 align="center">Featured research</h2>

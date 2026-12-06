@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-v3.png" alt="max@rommel: ASCII portrait with OS, host, languages, hobbies, contact and GitHub stats" width="100%">
+  <img src="assets/profile-v4.png" alt="ASCII portrait" width="55%">
 </p>
 
 <hr>
@@ -7,21 +7,56 @@
 <h2 align="center">Skills</h2>
 
 <p align="center">
-<b>Language</b><br><br>
+<b>Languages</b><br><br>
 <img src="assets/icons/python.svg" width="64" height="64" alt="Python" title="Python">
+<img src="assets/icons/rust.svg" width="64" height="64" alt="Rust" title="Rust">
+<img src="assets/icons/typescript.svg" width="64" height="64" alt="TypeScript" title="TypeScript">
+<img src="assets/icons/bash.svg" width="64" height="64" alt="Bash" title="Bash">
 </p>
 
 <p align="center">
-<b>Machine Learning &amp; Quantum</b><br><br>
+<b>ML, Quantum &amp; Data Science</b><br><br>
 <img src="assets/icons/pytorch.svg" width="64" height="64" alt="PyTorch" title="PyTorch">
+<img src="assets/icons/jax.svg" width="64" height="64" alt="JAX" title="JAX">
+<img src="assets/icons/pennylane.svg" width="64" height="64" alt="PennyLane" title="PennyLane">
+<img src="assets/icons/qiskit.svg" width="64" height="64" alt="Qiskit" title="Qiskit">
 <img src="assets/icons/huggingface.svg" width="64" height="64" alt="Hugging Face" title="Hugging Face">
 <img src="assets/icons/sklearn.svg" width="64" height="64" alt="scikit-learn" title="scikit-learn">
 <img src="assets/icons/numpy.svg" width="64" height="64" alt="NumPy" title="NumPy">
 <img src="assets/icons/pandas.svg" width="64" height="64" alt="pandas" title="pandas">
-<img src="assets/icons/qiskit.svg" width="64" height="64" alt="Qiskit" title="Qiskit">
+<img src="assets/icons/tensorflow.svg" width="64" height="64" alt="TensorFlow" title="TensorFlow">
+<img src="assets/icons/opencv.svg" width="64" height="64" alt="OpenCV" title="OpenCV">
 </p>
 
-<p align="center"><sub>Also: JAX, LoRA (PEFT), matrix product states, reproducible experiments with uv</sub></p>
+<p align="center">
+<b>Systems &amp; DevOps</b><br><br>
+<img src="assets/icons/linux.svg" width="64" height="64" alt="Linux" title="Linux">
+<img src="assets/icons/docker.svg" width="64" height="64" alt="Docker" title="Docker">
+<img src="assets/icons/kubernetes.svg" width="64" height="64" alt="Kubernetes" title="Kubernetes">
+<img src="assets/icons/k3s.svg" width="64" height="64" alt="k3s" title="k3s">
+<img src="assets/icons/helm.svg" width="64" height="64" alt="Helm" title="Helm">
+<img src="assets/icons/argocd.svg" width="64" height="64" alt="Argo CD" title="Argo CD">
+<img src="assets/icons/terraform.svg" width="64" height="64" alt="Terraform / OpenTofu" title="Terraform / OpenTofu">
+<img src="assets/icons/ansible.svg" width="64" height="64" alt="Ansible" title="Ansible">
+<img src="assets/icons/cilium.svg" width="64" height="64" alt="Cilium" title="Cilium">
+<img src="assets/icons/jenkins.svg" width="64" height="64" alt="Jenkins" title="Jenkins">
+<img src="assets/icons/githubactions.svg" width="64" height="64" alt="GitHub Actions" title="GitHub Actions">
+<img src="assets/icons/nginx.svg" width="64" height="64" alt="nginx" title="nginx">
+<img src="assets/icons/prometheus.svg" width="64" height="64" alt="Prometheus" title="Prometheus">
+<img src="assets/icons/grafana.svg" width="64" height="64" alt="Grafana" title="Grafana">
+</p>
+
+<p align="center">
+<b>Databases &amp; Messaging</b><br><br>
+<img src="assets/icons/cassandra.svg" width="64" height="64" alt="Apache Cassandra" title="Apache Cassandra">
+<img src="assets/icons/scylladb.svg" width="64" height="64" alt="ScyllaDB" title="ScyllaDB">
+<img src="assets/icons/postgres.svg" width="64" height="64" alt="PostgreSQL" title="PostgreSQL">
+<img src="assets/icons/redis.svg" width="64" height="64" alt="Redis" title="Redis">
+<img src="assets/icons/kafka.svg" width="64" height="64" alt="Apache Kafka" title="Apache Kafka">
+<img src="assets/icons/sqlite.svg" width="64" height="64" alt="SQLite" title="SQLite">
+</p>
+
+<p align="center"><sub>Research stack: JAX, PennyLane, Qiskit, PyTorch, LoRA (PEFT), matrix product states, reproducible experiments with uv</sub></p>
 
 <hr>
 

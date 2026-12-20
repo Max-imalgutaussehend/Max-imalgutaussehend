@@ -66,7 +66,6 @@
 <h4><a href="https://github.com/Max-imalgutaussehend/qec-research">qec-research</a></h4>
 <sub><b>Quantum error correction &amp; purity amplification</b></sub><br>
 Three-copy SWAPNET on IBM Heron: 931,840 measurements, two physical layouts and a study of the cost of extra rounds. A Steane [[7,1,3]] reference implements syndrome recovery and a single-ancilla-fault example.<br><br>
-<a href="https://maxrommel.de/projects/qec/"><img src="https://raw.githubusercontent.com/Max-imalgutaussehend/qec-research/main/assets/overview.svg" alt="SWAPNET hardware study and Steane QEC reference" width="100%"></a><br><br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square" alt="Qiskit"> <img src="https://img.shields.io/badge/QEC-2f7d5c?style=flat-square" alt="QEC">
 </td>
 <td width="50%" valign="top">
@@ -76,6 +75,14 @@ Reproduction of "Train on classical, deploy on quantum" (IQP circuit Born machin
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JAX-6E40C9?style=flat-square&logo=jax&logoColor=white" alt="JAX"> <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=ibm&logoColor=white" alt="Qiskit">
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<h4><a href="https://github.com/Max-imalgutaussehend/chest-xray-research">chest-xray-research</a></h4>
+<sub><b>Medical imaging</b></sub><br>
+Reproduction of CheXNet (14 findings on ChestX-ray14, patient-level split) and a follow-up study: can LoRA on a small image model reach the fully fine-tuned DenseNet-121, and how well calibrated is it? In progress.<br><br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/LoRA-6E40C9?style=flat-square&logo=huggingface&logoColor=white" alt="LoRA">
+</td>
+</tr>
 </table>
 
-<p align="center"><a href="https://github.com/Max-imalgutaussehend/chest-xray-research">CheXNet reproduction</a> · More at <a href="https://maxrommel.de/projects/">maxrommel.de</a></p>
+<p align="center">More at <a href="https://maxrommel.de/projects/">maxrommel.de</a></p>

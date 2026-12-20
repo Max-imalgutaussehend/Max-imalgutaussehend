@@ -63,15 +63,15 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h4><a href="https://github.com/Max-imalgutaussehend/qec-research">qec-research</a></h4>
+<h4><a href="https://github.com/Max-imalgutaussehend/swapnet-steane-benchmarks">SWAPNET &amp; Steane Benchmarks</a></h4>
 <sub><b>Quantum error correction &amp; purity amplification</b></sub><br>
 Three-copy SWAPNET on IBM Heron: 931,840 measurements, two physical layouts and a study of the cost of extra rounds. A Steane [[7,1,3]] reference implements syndrome recovery and a single-ancilla-fault example.<br><br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square" alt="Qiskit"> <img src="https://img.shields.io/badge/QEC-2f7d5c?style=flat-square" alt="QEC">
 </td>
 <td width="50%" valign="top">
-<h4><a href="https://github.com/Max-imalgutaussehend/qml-research">qml-research</a></h4>
+<h4><a href="https://github.com/Max-imalgutaussehend/iqp-born-machine-sparsification">IQP Born Machine Sparsification</a></h4>
 <sub><b>Quantum machine learning</b></sub><br>
-Reproduction of "Train on classical, deploy on quantum" (IQP circuit Born machines up to 805 bits) and a study of keeping only the largest two-qubit gates, with one 16-qubit run on IBM hardware.<br><br>
+Reproduction of "Train on classical, deploy on quantum" (IQP circuit Born machines up to 805 bits) and a study of keeping only the largest two-qubit gates, with 47 circuits across two 16-qubit jobs on IBM hardware.<br><br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JAX-6E40C9?style=flat-square&logo=jax&logoColor=white" alt="JAX"> <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=ibm&logoColor=white" alt="Qiskit">
 </td>
 </tr>
